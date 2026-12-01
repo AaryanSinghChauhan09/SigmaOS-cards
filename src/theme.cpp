@@ -12,7 +12,7 @@
 
 namespace {
 
-// Without Omarchy: a dark surface and Omarchy's fallback yellow.
+// Without SigmaOS: a dark surface and SigmaOS's fallback yellow.
 const QHash<QString, QColor> &fallbackColors() {
     static const QHash<QString, QColor> colors{
         {"accent", QColor("#FFD60A")},  {"background", QColor("#0e0e10")}, {"foreground", QColor("#e6e6e9")},
@@ -25,7 +25,7 @@ const QHash<QString, QColor> &fallbackColors() {
 
 // Older and hand-made themes name some colors differently. Each key takes the
 // first of its other names the theme has, in the order sigmaos-theme-color
-// (Omarchy's full resolver) tries them.
+// (SigmaOS's full resolver) tries them.
 const QList<QStringList> &aliases() {
     static const QList<QStringList> aliases{
         {"background", "bg", "color0"}, {"foreground", "fg", "color7"}, {"red", "color1"},
@@ -54,7 +54,7 @@ Theme::Theme(const QString &directory, QObject *parent, const QString &hyprctl, 
 
     // Corners follow Hyprland's effective rounding, which themes and personal
     // overrides can both set, so ask hyprctl rather than reading its config.
-    // Without Hyprland the corners stay sharp, like Omarchy's default.
+    // Without Hyprland the corners stay sharp, like SigmaOS's default.
     const bool hyprland = directory.isEmpty() && !qEnvironmentVariableIsEmpty("HYPRLAND_INSTANCE_SIGNATURE");
     m_hyprctl = !hyprctl.isEmpty() ? hyprctl : hyprland ? QStandardPaths::findExecutable("hyprctl") : QString();
     m_roundingTimeout.setSingleShot(true);
@@ -132,7 +132,7 @@ void Theme::refreshRounding() {
 
 // Every `key = "#rrggbb"` in a colors.toml, quoted or bare, with or without a
 // trailing comment, and whether the theme is light: its `mode`, a light.mode
-// file beside it, or failing both a light background, as Omarchy decides it.
+// file beside it, or failing both a light background, as SigmaOS decides it.
 Theme::Palette Theme::readThemeColors(const QString &path) {
     Palette palette;
     QFile file(path);
@@ -193,7 +193,7 @@ void Theme::reload() {
 
     // A theme switch replaces symlinks and files, so watch the parents too and
     // re-arm after every change. Watching the nearest existing ancestor means
-    // installing Omarchy later works without restarting the app.
+    // installing SigmaOS later works without restarting the app.
     QString ancestor = m_directory;
     while (!QFileInfo::exists(ancestor) && ancestor != "/")
         ancestor = QFileInfo(ancestor).absolutePath();

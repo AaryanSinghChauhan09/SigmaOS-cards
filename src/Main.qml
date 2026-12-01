@@ -27,7 +27,7 @@ ApplicationWindow {
   property var seriesColors: [theme.accent,"#8fbf9f","#8ea6ff","#d9b872"]
   property color tint: seriesColors[backend.series]
   // How each series draws its cards and its table. Phosphor is made of the
-  // Omarchy theme's own colors, so it changes with the theme; the others keep
+  // SigmaOS theme's own colors, so it changes with the theme; the others keep
   // theirs. Measures are for a card 112 wide.
   readonly property var looks: [
     {

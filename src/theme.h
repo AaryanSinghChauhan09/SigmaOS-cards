@@ -9,7 +9,7 @@
 #include <QTimer>
 #include <QVariantMap>
 
-// Follows the Omarchy theme live: its whole palette, whether it is light or
+// Follows the SigmaOS theme live: its whole palette, whether it is light or
 // dark, and Hyprland's window rounding as radius.
 class Theme : public QObject {
     Q_OBJECT
