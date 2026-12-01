@@ -1,4 +1,7 @@
-# AGENTS.md — $d
+# AGENTS.md — SigmaOS-cards
+
+SigmaOS component: **SigmaOS-cards**.
+
 
 Machine-readable rules for AI agents working in this repository.
 
