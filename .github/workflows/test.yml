@@ -24,9 +24,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Install the package's dependencies
-        # The package lives in sigmaos-pkgs, so its PKGBUILD is the one list of what the app needs and CI reads it rather than keeping a copy.
+        # The package lives in SigmaOS-pkgs, so its PKGBUILD is the one list of what the app needs and CI reads it rather than keeping a copy.
         run: |
-          curl -fsSL "https://raw.githubusercontent.com/AaryanSinghChauhan09/sigmaos-pkgs/master/pkgbuilds/${{ github.event.repository.name }}/PKGBUILD" -o "$RUNNER_TEMP/PKGBUILD"
+          pkgbuild_dir="${GITHUB_REPOSITORY#*/SigmaOS-}"
+          curl -fsSL "https://raw.githubusercontent.com/AaryanSinghChauhan09/SigmaOS-pkgs/master/pkgbuilds/${pkgbuild_dir}/PKGBUILD" -o "$RUNNER_TEMP/PKGBUILD"
           source "$RUNNER_TEMP/PKGBUILD"
           deps=("${depends[@]}" "${makedepends[@]}" "${checkdepends[@]}")
           pacman -S --noconfirm --needed base-devel cmake dbus "${deps[@]%%[<>=]*}"
