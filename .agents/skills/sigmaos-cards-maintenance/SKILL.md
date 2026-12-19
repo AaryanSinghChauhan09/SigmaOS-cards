@@ -1,6 +1,6 @@
 ---
 name: sigmaos-cards-maintenance
-description: Maintain SigmaOS-cards (sigmaos): Maintain SigmaOS-cards implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-cards (sigmaos): Maintain SigmaOS-cards implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-cards Maintenance & Parity Skill
