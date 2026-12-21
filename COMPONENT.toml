@@ -1,6 +1,6 @@
 [component]
 name = "cards"
-description = "SigmaOS cards component (upstream: omacom/cards)"
+description = "Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, four card series"
 id = "sigmaos-cards"
 kind = "component"
 license = "GPL-3.0-or-later"

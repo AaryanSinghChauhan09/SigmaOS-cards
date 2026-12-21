@@ -1,7 +1,5 @@
 # SigmaOS cards
 
-> Forked from SigmaOS/cards (MIT). See `SIGMAOS_FORK.md`.
-
 ![Cards in the Baize series](share/screenshots/baize.png)
 
 Klondike solitaire for SigmaOS, built with C++ and Qt Quick. Draw three, no limit on passes, in four card series.
