@@ -1,6 +1,6 @@
 # SigmaOS-cards Component Wiki
 
-SigmaOS SigmaOS-cards component
+Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, four card series
 
 ## Overview
 
