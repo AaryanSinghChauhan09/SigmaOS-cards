@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Flashcard decks with SM-2 spaced repetition (omacom/cards port)
+- **Description:** Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, four card series
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `cards` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
