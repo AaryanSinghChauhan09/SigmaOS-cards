@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 1 source file(s), ~56 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: normalize fork attribution + refresh README/wiki identity (2026-12-21)
+- **Last commit:** docs: fix See Also links to match link targets and add descriptions (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
