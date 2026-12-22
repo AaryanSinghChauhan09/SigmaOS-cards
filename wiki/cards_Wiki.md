@@ -6,7 +6,7 @@ Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, fou
 
 SigmaOS-cards is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-cards`
 
 **Depends on:** (none)
 
