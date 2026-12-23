@@ -1,5 +1,5 @@
 [component]
-name = "cards"
+name = "SigmaOS-cards"
 description = "Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, four card series"
 id = "sigmaos-cards"
 kind = "component"
