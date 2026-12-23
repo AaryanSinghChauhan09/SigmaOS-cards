@@ -23,7 +23,7 @@ make test
 - GPL-3.0-or-later. SigmaOS identity only; no upstream project references.
 - Docs live in the GitHub Wiki; keep `docs/` minimal staging content.
 - Follow SOLID, DRY, KISS, YAGNI; fail-fast errors; secure defaults.
-- Component manifest: `COMPONENT.tomL`. Interconnect: `tools-sigmaos.sh`.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
 
 ## Repository Skill
 
