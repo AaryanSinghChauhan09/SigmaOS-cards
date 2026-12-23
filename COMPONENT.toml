@@ -3,6 +3,7 @@ name = "SigmaOS-cards"
 description = "Klondike solitaire card game for SigmaOS — C++/Qt Quick, draw-three rules, four card series"
 id = "sigmaos-cards"
 kind = "component"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [component.metadata]
@@ -16,3 +17,4 @@ depends_on = []
 
 [maturity]
 status = "Implemented"
+test_evidence = "GitHub Actions CI workflow present (.github/workflows)"
